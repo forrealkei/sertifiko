@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sertifiko is a hypothetical web-based prototype for barangay certificate issuance in Barangay Ampayon.">
+<title>Request a Certificate | Sertifiko</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="icon" href="../assets/images/seal.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header"><div class="wrap"><div class="bar">
+<a class="brand" href="../index.html"><img src="../assets/images/seal.svg" alt="" width="40" height="40">Sertifiko</a>
+<nav aria-label="Main"><ul class="menu">
+<li><a href="../index.html">Home</a></li>
+<li><a href="../pages/certificates.html">Certificates</a></li>
+<li><a href="../pages/contact.html" aria-current="page">Request</a></li>
+</ul></nav></div></div></header>
+<main id="main">
+<div class="wrap">
+<section aria-labelledby="r">
+<h1 id="r">Request a certificate</h1>
+<p class="notice"><strong>Prototype form:</strong> this form does not send or store anything. Please do not enter passwords, financial details or medical information.</p>
+<div class="contact">
+<form action="#" method="get">
+<div><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+<div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required>
+<p class="hint">We would use this to tell you when the certificate is ready.</p></div>
+<div><label for="type">Certificate type</label>
+<select id="type" name="type" required>
+<option value="">Choose one</option>
+<option>Barangay Clearance</option>
+<option>Certificate of Residency</option>
+<option>Certificate of Indigency</option>
+<option>Business Clearance</option>
+<option>Good Moral Certificate</option>
+</select></div>
+<div><label for="purpose">What will you use it for?</label><textarea id="purpose" name="purpose" rows="3" required></textarea></div>
+<fieldset><legend>How will you collect it?</legend>
+<p class="choice"><input id="pickup" name="collect" type="radio" value="pickup" checked><label for="pickup">Pick up at the barangay hall</label></p>
+<p class="choice"><input id="call" name="collect" type="radio" value="call"><label for="call">Call me first</label></p>
+</fieldset>
+<button class="btn" type="submit">Submit sample request</button>
+</form>
+
+<aside aria-labelledby="c">
+<h2 id="c">Contact the barangay hall</h2>
+<ul>
+<li>Address: [add the hall's exact address]</li>
+<li>Hours: Monday to Friday, 8:00 AM to 5:00 PM (sample)</li>
+<li>Phone: [add the official number]</li>
+</ul>
+<p>Replace these sample details with official information before using this site for real.</p>
+<p><a class="btn alt" href="certificates.html">Review requirements first</a></p>
+</aside>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><p><strong>Sertifiko</strong> is a student project prototype for Barangay Ampayon. The scenario is hypothetical and is not an official barangay website. All details are sample data; confirm requirements with the barangay hall.</p></div></footer>
+</body>
+</html>
